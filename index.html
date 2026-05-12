@@ -1,206 +1,160 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>+1.000 Convites Editáveis + Calculadora de Precificação</title>
+    <title>MEGA PACK FLORK CANECAS™ - +1500 Artes Premium</title>
     <meta name="description"
-        content="Tenha acesso imediato a mais de 1.000 modelos profissionais de convites prontos para personalizar e vender.">
+        content="A biblioteca definitiva para quem quer criar e vender canecas personalizadas sem perder horas criando artes do zero.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image" href="mockup03.png" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/mockup01.png" fetchpriority="high">
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Montserrat:wght@800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
         media="print" onload="this.media='all'">
-
-    <!-- Meta Pixel Code -->
-    <script>
-        !function (f, b, e, v, n, t, s) {
-            if (f.fbq) return; n = f.fbq = function () {
-                n.callMethod ?
-                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
-            };
-            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
-            n.queue = []; t = b.createElement(e); t.async = !0;
-            t.src = v; s = b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t, s)
-        }(window, document, 'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '2469092110181789');
-        fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-            src="https://www.facebook.com/tr?id=2469092110181789&ev=PageView&noscript=1" /></noscript>
-    <!-- End Meta Pixel Code -->
-
-    <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck
-        data-utmify-prevent-subids async defer></script>
-
-
     <noscript>
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     </noscript>
     <style>
         :root {
-            --primary: #E9125E;
+            --primary: #FFCC00;
             --white: #FFFFFF;
-            --text-dark: #1A1A1A;
+            --secondary: #000000;
         }
 
         body {
             font-family: 'Inter', sans-serif;
             background: var(--white);
-            color: var(--text-dark);
+            color: var(--secondary);
             margin: 0;
             overflow-x: hidden;
+            line-height: 1.4;
         }
 
         .hero {
-            padding: 40px 0 20px;
+            padding: 60px 0 40px;
             text-align: center;
         }
 
         .main-title {
-            font-size: 19px;
-            line-height: 1.5;
-            margin-bottom: 25px;
+            font-size: 28px;
+            font-weight: 900;
+            margin-bottom: 30px;
             padding: 0 10px;
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .highlight-yellow {
+            background: var(--primary);
+            padding: 2px 8px;
+            box-shadow: 4px 4px 0 #000;
+            display: inline-block;
+            margin: 5px 0;
         }
 
         .hero-image img {
             width: 100%;
-            max-width: 240px;
+            max-width: 300px;
             height: auto;
             display: block;
             margin: 0 auto;
+            border: 4px solid #000;
+            box-shadow: 12px 12px 0px #000;
+            transform: rotate(-2deg);
         }
 
         .cta-btn {
             display: block;
-            background: var(--primary);
+            background: #22C55E;
             color: white;
-            padding: 18px;
-            border-radius: 50px;
-            font-weight: 800;
+            padding: 25px;
+            border-radius: 6px;
+            font-weight: 900;
             text-align: center;
             text-decoration: none;
+            border: 4px solid #000;
+            box-shadow: 8px 8px 0 #000;
+            text-transform: uppercase;
+            font-size: 20px;
         }
     </style>
 </head>
 
 <body>
 
-    <!-- Social Proof Notification -->
+    <!-- Social Proof Float -->
     <div id="social-proof" class="social-proof">
-        <div class="sp-icon">
-            <i class="fas fa-check"></i>
-        </div>
+        <div class="sp-icon"><i class="fas fa-bolt"></i></div>
         <div class="sp-content">
-            <span id="sp-name">Daniela</span> acabou de comprar o <span class="highlight">plano completo</span>
-            <small id="sp-meta">há 4 minutos • Fortaleza - CE</small>
+            <strong id="sp-name">Daniela</strong>
+            <div id="sp-meta">acabou de comprar o <span class="highlight">Mega Pack</span><br>há 4 minutos • Fortaleza -
+                CE</div>
         </div>
     </div>
 
     <!-- Header Bar -->
     <div class="top-bar">
-        OFERTA VÁLIDA ATÉ <span id="current-date">11/05/2026</span>
+        OFERTA LIMITADA ENCERRA EM: <span id="hours">00</span>:<span id="minutes">00</span>:<span id="seconds">00</span>
     </div>
 
     <!-- HERO SECTION -->
     <section class="hero">
         <div class="container">
             <h1 class="main-title">
-                <span class="pink bold d-block">+1.000 Convites Editáveis</span>
-                <span class="d-block">para Aniversário, Casamento,</span>
-                <span class="d-block">Chá de Bebê e Formatura <span class="pink bold">+</span></span>
-                <span class="pink bold d-block">Calculadora de Precificação</span>
+                <span class="highlight-yellow">+1500 Artes Flork Premium</span><br>
+                Prontas Para Sublimação<br>
+                <span class="highlight-yellow">Acesso Imediato</span>
             </h1>
 
             <div class="hero-image">
-                <img src="mockup03.png" alt="Mockup dos Convites" width="240" height="240" fetchpriority="high">
+                <img src="assets/mockup01.png" alt="Mockup Mega Pack Flork" width="300" height="300"
+                    fetchpriority="high">
             </div>
 
             <p class="hero-sub">
-                Tenha acesso imediato a modelos profissionais de convites — prontos para personalizar no celular,
-                imprimir ou enviar por WhatsApp e começar a vender hoje mesmo.
+                A biblioteca definitiva para quem quer criar e vender canecas personalizadas sem perder horas criando
+                artes do zero.
             </p>
 
-            <a href="#precos" class="cta-btn main-cta pulse">QUERO COMEÇAR HOJE</a>
+            <a href="#precos" class="cta-btn pulse">QUERO O MEGA PACK POR R$9,90</a>
         </div>
     </section>
 
     <!-- VEJA OS MODELOS SECTION -->
-    <section class="models-gallery">
+    <section class="models-gallery" style="padding: 40px 0;">
         <div class="container">
-            <h2 class="gallery-title">VEJA OS MODELOS QUE VOCÊ PODE <span class="pink">MONTAR E VENDER</span></h2>
+            <h2 class="main-title" style="text-align: center; margin-bottom: 40px;">VEJA O QUE VOCÊ VAI <span
+                    class="highlight-yellow">RECEBER</span></h2>
             <div class="gallery-scroll">
                 <div class="gallery-track">
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-01.png" alt="Modelo 1"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-02.png" alt="Modelo 2"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-03.png" alt="Modelo 3"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-04.png" alt="Modelo 4"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-05.png" alt="Modelo 5"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-06.png" alt="Modelo 6"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-07.png" alt="Modelo 7"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-08.png" alt="Modelo 8"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-09.png" alt="Modelo 9"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-10.png" alt="Modelo 10"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-11.png" alt="Modelo 11"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-12.png" alt="Modelo 12"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-13.png" alt="Modelo 13"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-14.png" alt="Modelo 14"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-15.png" alt="Modelo 15"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-16.png" alt="Modelo 16"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-17.png" alt="Modelo 17"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-18.png" alt="Modelo 18"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-19.png" alt="Modelo 19"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-20.png" alt="Modelo 20"
-                            width="220" height="300" loading="lazy"></div>
-                    <!-- Duplicados para Loop Infinito -->
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-01.png" alt="Modelo 1"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-02.png" alt="Modelo 2"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-03.png" alt="Modelo 3"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-04.png" alt="Modelo 4"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-05.png" alt="Modelo 5"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-06.png" alt="Modelo 6"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-07.png" alt="Modelo 7"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-08.png" alt="Modelo 8"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-09.png" alt="Modelo 9"
-                            width="220" height="300" loading="lazy"></div>
-                    <div class="gallery-item"><img src="imagens-convites-prontos/convite-10.png" alt="Modelo 10"
-                            width="220" height="300" loading="lazy"></div>
+                    <div class="gallery-item"><img src="assets/galeria/caneca_advogado.png" alt="Flork Advogado"
+                            width="180" height="250" loading="lazy"></div>
+                    <div class="gallery-item"><img src="assets/galeria/caneca_boleto.png" alt="Flork Boleto" width="180"
+                            height="250" loading="lazy"></div>
+                    <div class="gallery-item"><img src="assets/galeria/caneca_cafe.png" alt="Flork Café" width="180"
+                            height="250" loading="lazy"></div>
+                    <div class="gallery-item"><img src="assets/galeria/caneca_chato.png" alt="Flork Chato" width="180"
+                            height="250" loading="lazy"></div>
+                    <div class="gallery-item"><img src="assets/galeria/caneca_dieta.png" alt="Flork Dieta" width="180"
+                            height="250" loading="lazy"></div>
+                    <div class="gallery-item"><img src="assets/galeria/caneca_sono.png" alt="Flork Sono" width="180"
+                            height="250" loading="lazy"></div>
+                    <div class="gallery-item"><img src="assets/galeria/caneca_ranço.png" alt="Flork Ranço" width="180"
+                            height="250" loading="lazy"></div>
+                    <div class="gallery-item"><img src="assets/galeria/caneca_sublimador.png" alt="Flork Sublimador"
+                            width="180" height="250" loading="lazy"></div>
+                    <!-- Duplicate for infinite loop -->
+                    <div class="gallery-item"><img src="assets/galeria/caneca_advogado.png" alt="Flork Advogado"
+                            width="180" height="250" loading="lazy"></div>
+                    <div class="gallery-item"><img src="assets/galeria/caneca_boleto.png" alt="Flork Boleto" width="180"
+                            height="250" loading="lazy"></div>
                 </div>
             </div>
         </div>
@@ -209,139 +163,84 @@
     <!-- SCROLLING BANNER -->
     <div class="ticker-wrap">
         <div class="ticker">
-            <div class="ticker-item">Aniversário Infantil</div>
-            <div class="ticker-item">Casamento</div>
-            <div class="ticker-item">Chá de Bebê</div>
-            <div class="ticker-item">Chá Revelação</div>
-            <div class="ticker-item">Formatura</div>
-            <div class="ticker-item">Batizado</div>
-            <div class="ticker-item">15 Anos</div>
-            <div class="ticker-item">Bodas</div>
-            <div class="ticker-item">Save the Date</div>
-            <div class="ticker-item">Convite Animado</div>
-            <div class="ticker-item">Aniversário Adulto</div>
-            <div class="ticker-item">Festa Junina</div>
-            <div class="ticker-item">Natal</div>
-            <div class="ticker-item">Corporativo</div>
-            <div class="ticker-item">Calculadora</div>
+            <div class="ticker-item">Sublimação Profissional</div>
+            <div class="ticker-item">Canecas de Alta Qualidade</div>
+            <div class="ticker-item">Flork Memes Virais</div>
+            <div class="ticker-item">Mockups Premium Inclusos</div>
+            <div class="ticker-item">Artes 100% Editáveis</div>
+            <div class="ticker-item">Acesso Vitalício</div>
         </div>
     </div>
 
     <!-- O QUE VOCÊ VAI RECEBER -->
     <section class="what-receive">
-        <div class="pink-header">O QUE VOCÊ VAI RECEBER</div>
+        <div class="tape-header">VOCÊ RECEBE TUDO ISSO:</div>
         <div class="container">
             <div class="bundle-mockup">
-                <img src="mockup01.png" alt="Bundle Mockup" width="380" height="380" loading="lazy">
+                <img src="assets/mockup02.png" alt="Bundle Flork" width="400" height="400" loading="lazy">
             </div>
 
-            <div class="acesso-badge">ACESSO IMEDIATO</div>
+            <div class="acesso-badge">LIBERAÇÃO IMEDIATA APÓS O PIX</div>
 
             <div class="items-list">
-                <!-- Item 1 -->
-                <div class="item-card">
-                    <span class="item-tag">ITEM 01</span>
-                    <h3>+1.000 CONVITES PRONTOS PARA VENDER</h3>
-                    <p>Mais de 1.000 convites organizados e prontos para personalizar e vender na hora — dos eventos
-                        mais procurados do mercado.</p>
-                    <ul class="benefit-list">
-                        <li><i class="fas fa-check"></i> Aniversário Infantil (Menino)</li>
-                        <li><i class="fas fa-check"></i> Aniversário Infantil (Menina)</li>
-                        <li><i class="fas fa-check"></i> Aniversário Adulto</li>
-                        <li><i class="fas fa-check"></i> Casamento</li>
-                        <li><i class="fas fa-check"></i> Chá de Bebê</li>
-                        <li><i class="fas fa-check"></i> Chá Revelação</li>
-                        <li><i class="fas fa-check"></i> Formatura</li>
-                        <li><i class="fas fa-check"></i> Batizado</li>
-                        <li><i class="fas fa-check"></i> 15 Anos</li>
-                        <li><i class="fas fa-check"></i> Bodas</li>
-                        <li><i class="fas fa-check"></i> Save the Date</li>
-                        <li><i class="fas fa-check"></i> Festa Junina / Natal / Páscoa</li>
-                        <li><i class="fas fa-check"></i> Corporativo</li>
-                        <li><i class="fas fa-check"></i> E muito mais...</li>
-                    </ul>
+                <div class="item"><i class="fas fa-check-square"></i>
+                    <div><strong>+1500 Artes Flork Premium</strong>
+                        <p>Prontas para canecas, xícaras e brindes.</p>
+                    </div>
                 </div>
-
-                <!-- Item 2 -->
-                <div class="item-card">
-                    <span class="item-tag">ITEM 02</span>
-                    <h3>CALCULADORA DE PRECIFICAÇÃO AUTOMÁTICA</h3>
-                    <p>Coloca o tipo de convite e ela te diz exatamente quanto cobrar — sem chute, sem medo de errar o
-                        preço e sem perder venda.</p>
+                <div class="item"><i class="fas fa-check-square"></i>
+                    <div><strong>Artes Por Nichos</strong>
+                        <p>Futebol, Profissões, Casais, Memes e muito mais...</p>
+                    </div>
                 </div>
-
-                <!-- Item 3 -->
-                <div class="item-card">
-                    <span class="item-tag">ITEM 03</span>
-                    <h3>VIDEOAULA PASSO A PASSO DE PERSONALIZAÇÃO</h3>
-                    <p>Mesmo sem nunca ter mexido no Canva, você assiste, segue o passo a passo e já sai com o convite
-                        pronto para vender.</p>
+                <div class="item"><i class="fas fa-check-square"></i>
+                    <div><strong>Mockups Reais</strong>
+                        <p>Para divulgar no Instagram, Shopee e WhatsApp.</p>
+                    </div>
+                </div>
+                <div class="item"><i class="fas fa-check-square"></i>
+                    <div><strong>Arquivos PNG/PDF/JPG</strong>
+                        <p>Alta resolução para impressão perfeita.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- POR QUE ESCOLHER -->
-    <section class="why-us">
+    <!-- FEATURES -->
+    <section class="features">
         <div class="container">
-            <h2 class="section-title">Por que escolher esses Convites?</h2>
+            <h2 class="main-title" style="margin-bottom: 50px;">POR QUE O <span class="highlight-yellow">MEGA
+                    PACK</span>?</h2>
             <div class="features-grid">
                 <div class="feature-card">
-                    <div class="icon-wrap"><i class="fas fa-bullseye"></i></div>
-                    <h4>Comece do zero sem travar</h4>
-                    <p>Mesmo sem experiência você consegue personalizar pelo celular.</p>
+                    <div class="icon-wrap"><i class="fas fa-clock"></i></div>
+                    <h4>Economize Horas</h4>
+                    <p>Não perca tempo criando artes do zero.</p>
                 </div>
                 <div class="feature-card">
                     <div class="icon-wrap"><i class="fas fa-bolt"></i></div>
-                    <h4>Pronto em 5 minutos</h4>
-                    <p>Cada convite leva de 3 a 5 minutos para personalizar.</p>
+                    <h4>Produza Mais</h4>
+                    <p>Escolha a arte, personalize e imprima na hora.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="icon-wrap"><i class="fas fa-dollar-sign"></i></div>
-                    <h4>Custo ZERO para produzir</h4>
-                    <p>Envia pelo WhatsApp e fica com 100% do lucro.</p>
+                    <div class="icon-wrap"><i class="fas fa-money-bill-wave"></i></div>
+                    <h4>Venda Mais</h4>
+                    <p>Tenha um catálogo gigante para seus clientes.</p>
                 </div>
-                <div class="feature-card">
-                    <div class="icon-wrap"><i class="fas fa-mobile-alt"></i></div>
-                    <h4>Saiba exatamente quanto cobrar</h4>
-                    <p>A Calculadora Automática já te diz o preço certo.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="icon-wrap"><i class="fas fa-shopping-cart"></i></div>
-                    <h4>Eventos mais procurados</h4>
-                    <p>Temas com maior demanda do mercado.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="icon-wrap"><i class="fas fa-box-open"></i></div>
-                    <h4>Tudo organizado</h4>
-                    <p>Encontre tudo pronto para usar em um só lugar.</p>
-                </div>
-            </div>
-            <div class="cta-wrapper-pink">
-                <a href="#precos" class="cta-btn secondary">Quero os convites agora! →</a>
             </div>
         </div>
     </section>
 
-    <!-- IDEAL PARA VOCÊ -->
+    <!-- IDEAL PARA -->
     <section class="ideal-for">
         <div class="container">
-            <h2 class="section-title">Ideal <span class="pink">para você</span> que deseja:</h2>
+            <h2 class="main-title" style="color: var(--primary); margin-bottom: 40px;">Ideal para você:</h2>
             <div class="checklist">
-                <div class="check-item"><i class="fas fa-check-square"></i> Precisa de dinheiro rápido para pagar as
-                    contas</div>
-                <div class="check-item"><i class="fas fa-check-square"></i> Não sabe por onde começar</div>
-                <div class="check-item"><i class="fas fa-check-square"></i> Quer uma renda sem sair de casa</div>
-                <div class="check-item"><i class="fas fa-check-square"></i> Tem medo de cobrar errado e perder a venda
-                </div>
-                <div class="check-item"><i class="fas fa-check-square"></i> Precisa de algo fácil, prático e sem
-                    experiência</div>
-                <div class="check-item"><i class="fas fa-check-square"></i> Já tentou outras formas e nunca deu certo
-                </div>
-                <div class="check-item"><i class="fas fa-check-square"></i> Não tem muito tempo mas precisa de dinheiro
-                    agora</div>
-                <div class="check-item"><i class="fas fa-check-square"></i> Só tem um celular e quer trabalhar com ele
-                </div>
+                <div class="check-item"><i class="fas fa-check"></i> Sublimadores que querem agilidade</div>
+                <div class="check-item"><i class="fas fa-check"></i> Designers e Artesãos</div>
+                <div class="check-item"><i class="fas fa-check"></i> Lojistas de personalizados</div>
+                <div class="check-item"><i class="fas fa-check"></i> Quem quer renda extra</div>
             </div>
         </div>
     </section>
@@ -349,96 +248,80 @@
     <!-- BÔNUS SECTION -->
     <section class="bonus-section">
         <div class="container">
-            <h3 class="bonus-pre">E NÃO PARA POR AÍ... TEM MAIS!</h3>
-            <h2 class="bonus-title">Você também vai receber…</h2>
-            <div class="bonus-badge">6 BÔNUS EXCLUSIVOS</div>
+            <div class="bonus-pre" style="text-align: center; font-weight: 900; color: #666; margin-bottom: 10px;">
+                PRESENTES EXCLUSIVOS</div>
+            <h2 class="main-title" style="text-align: center; margin-bottom: 50px;">BÔNUS LIBERADOS <span
+                    class="highlight-yellow">HOJE</span></h2>
 
             <div class="bonus-grid">
                 <!-- Bônus 1 -->
                 <div class="bonus-card">
-                    <div class="bonus-header">#1 – BÔNUS HOJE!</div>
-                    <div class="bonus-img"><img src="bonus1.PNG" alt="Bônus 1" width="220" height="220" loading="lazy">
-                    </div>
+                    <div class="bonus-header">BÔNUS BUSINESS 01</div>
+                    <div class="bonus-img"><img src="assets/bonus1.PNG" alt="Planilha de Precificação" width="280"
+                            height="280" loading="lazy"></div>
                     <div class="bonus-body">
-                        <h4>KIT PRIMEIRA VENDA</h4>
-                        <p>Tudo o que você precisa para fazer sua primeira venda — mesmo sem ter vendido nada antes.</p>
-                        <div class="bonus-footer">
-                            <span class="old-price-bonus">De R$37</span>
-                            <span class="free-badge">GRÁTIS HOJE</span>
-                        </div>
+                        <h4>PLANILHA DE PRECIFICAÇÃO AUTOMÁTICA</h4>
+                        <p>Chega de levar prejuízo! Saiba exatamente quanto cobrar por cada caneca levando em conta seus
+                            custos e lucro real.</p>
+                        <div
+                            style="font-size: 13px; font-weight: 800; color: #999; margin-bottom: 10px; text-decoration: line-through;">
+                            VALOR ORIGINAL: R$ 67,00</div>
+                        <div class="free-badge">GRÁTIS HOJE</div>
                     </div>
                 </div>
                 <!-- Bônus 2 -->
                 <div class="bonus-card">
-                    <div class="bonus-header">#2 – BÔNUS HOJE!</div>
-                    <div class="bonus-img"><img src="bonus2.PNG" alt="Bônus 2" width="220" height="220" loading="lazy">
-                    </div>
+                    <div class="bonus-header">BÔNUS ESTRATÉGICO 02</div>
+                    <div class="bonus-img"><img src="assets/bonus2.PNG" alt="Calendário de Vendas" width="280"
+                            height="280" loading="lazy"></div>
                     <div class="bonus-body">
-                        <h4>100 FORMAS DE DIVULGAR + PLANNER 30 DIAS</h4>
-                        <p>100 ideias prontas de posts e um planner de 30 dias para você divulgar no WhatsApp e
-                            Instagram.</p>
-                        <div class="bonus-footer">
-                            <span class="old-price-bonus">De R$47</span>
-                            <span class="free-badge">GRÁTIS HOJE</span>
-                        </div>
+                        <h4>CALENDÁRIO DE VENDAS 2025/2026</h4>
+                        <p>O mapa das datas que mais vendem no ano. Saiba com antecedência quando preparar suas
+                            campanhas e não perca nenhuma oportunidade.</p>
+                        <div
+                            style="font-size: 13px; font-weight: 800; color: #999; margin-bottom: 10px; text-decoration: line-through;">
+                            VALOR ORIGINAL: R$ 47,00</div>
+                        <div class="free-badge">GRÁTIS HOJE</div>
                     </div>
                 </div>
                 <!-- Bônus 3 -->
                 <div class="bonus-card">
-                    <div class="bonus-header">#3 – BÔNUS HOJE!</div>
-                    <div class="bonus-img"><img src="bonus3.PNG" alt="Bônus 3" width="220" height="220" loading="lazy">
-                    </div>
+                    <div class="bonus-header">BÔNUS MARKETING 03</div>
+                    <div class="bonus-img"><img src="assets/bonus3.PNG" alt="Criativos para Anúncios" width="280"
+                            height="280" loading="lazy"></div>
                     <div class="bonus-body">
-                        <h4>100 MENSAGENS PRONTAS PARA VENDER</h4>
-                        <p>Copie, cole no WhatsApp e chame clientes na hora — sem precisar pensar no que escrever.</p>
-                        <div class="bonus-footer">
-                            <span class="old-price-bonus">De R$37</span>
-                            <span class="free-badge">GRÁTIS HOJE</span>
-                        </div>
+                        <h4>PACK DE CRIATIVOS PARA ANÚNCIOS</h4>
+                        <p>Vídeos e artes prontas para você usar no Facebook, Instagram e WhatsApp. Atraia clientes
+                            todos os dias sem precisar gravar nada.</p>
+                        <div
+                            style="font-size: 13px; font-weight: 800; color: #999; margin-bottom: 10px; text-decoration: line-through;">
+                            VALOR ORIGINAL: R$ 127,00</div>
+                        <div class="free-badge">GRÁTIS HOJE</div>
                     </div>
                 </div>
-                <!-- Bônus 4 -->
-                <div class="bonus-card">
-                    <div class="bonus-header">#4 – BÔNUS HOJE!</div>
-                    <div class="bonus-img"><img src="bonus4.PNG" alt="Bônus 4" width="220" height="220" loading="lazy">
-                    </div>
-                    <div class="bonus-body">
-                        <h4>+200 ARTES PRONTAS PARA STORIES E FEED</h4>
-                        <p>Mais de 200 artes prontas para divulgar seus convites nos stories e no feed.</p>
-                        <div class="bonus-footer">
-                            <span class="old-price-bonus">De R$27</span>
-                            <span class="free-badge">GRÁTIS HOJE</span>
-                        </div>
-                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="main-title" style="margin-bottom: 50px; text-align: center;">O que dizem os <span
+                    class="highlight-yellow">sublimadores</span>:</h2>
+            <div class="t-card">
+                <div class="t-header">
+                    <div class="t-avatar"><img src="https://randomuser.me/api/portraits/women/11.jpg" alt="Ana"></div>
+                    <div class="t-info"><strong>Ana Maria P.</strong><br><small>Recife - PE</small></div>
                 </div>
-                <!-- Bônus 5 -->
-                <div class="bonus-card">
-                    <div class="bonus-header">#5 – BÔNUS HOJE!</div>
-                    <div class="bonus-img"><img src="bonus5.PNG" alt="Bônus 5" width="220" height="220" loading="lazy">
-                    </div>
-                    <div class="bonus-body">
-                        <h4>PACK SAVE THE DATE</h4>
-                        <p>Convites de "Salve a Data" muito procurados para casamentos e eventos.</p>
-                        <div class="bonus-footer">
-                            <span class="old-price-bonus">De R$37</span>
-                            <span class="free-badge">GRÁTIS HOJE</span>
-                        </div>
-                    </div>
+                <p>"As artes são incríveis! Eu perdia muito tempo criando, agora é só baixar e imprimir. Valeu cada
+                    centavo!"</p>
+            </div>
+            <div class="t-card">
+                <div class="t-header">
+                    <div class="t-avatar"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="João"></div>
+                    <div class="t-info"><strong>João Pedro S.</strong><br><small>São Paulo - SP</small></div>
                 </div>
-                <!-- Bônus 6 -->
-                <div class="bonus-card">
-                    <div class="bonus-header">#6 – BÔNUS HOJE!</div>
-                    <div class="bonus-img"><img src="bonus6.PNG" alt="Bônus 6" width="220" height="220" loading="lazy">
-                    </div>
-                    <div class="bonus-body">
-                        <h4>CONVITES ANIMADOS EDITÁVEIS</h4>
-                        <p>Convites com animação que as pessoas cobram de R$80 a R$150 no mercado.</p>
-                        <div class="bonus-footer">
-                            <span class="old-price-bonus">De R$47</span>
-                            <span class="free-badge">GRÁTIS HOJE</span>
-                        </div>
-                    </div>
-                </div>
+                <p>"Pack muito completo e organizado. Os mockups ajudam demais a vender pelo WhatsApp."</p>
             </div>
         </div>
     </section>
@@ -446,132 +329,53 @@
     <!-- PRICING SECTION -->
     <section id="precos" class="pricing">
         <div class="container">
-            <h2 class="pricing-title">Escolha o Melhor Plano <br> <span class="pink">Para Você!</span></h2>
-
-            <div class="countdown-wrap">
-                <p>OFERTA LIMITADA – TERMINA EM:</p>
-                <div class="timer">
-                    <div class="timer-box"><span id="hours">03</span><small>HORAS</small></div>
-                    <div class="timer-sep">:</div>
-                    <div class="timer-box"><span id="minutes">55</span><small>MINUTOS</small></div>
-                    <div class="timer-sep">:</div>
-                    <div class="timer-box"><span id="seconds">17</span><small>SEGUNDOS</small></div>
-                </div>
-            </div>
-
-            <div class="plans">
-                <!-- Basic Plan -->
-                <div class="plan-card basic">
-                    <h3>Plano Básico</h3>
-                    <div class="warning-pill"><i class="fas fa-exclamation-triangle"></i> Você está perdendo os bônus
-                    </div>
-
-                    <div class="plan-mockup"><img src="mockup02.png" alt="Mockup Básico"></div>
-
+            <div class="pricing-grid">
+                <!-- Plano Básico -->
+                <div class="plan-card">
+                    <div class="plan-header">MEGA PACK BÁSICO</div>
+                    <div class="plan-price"><span class="currency">R$</span><span class="amount">9,90</span></div>
                     <ul class="plan-features">
-                        <li><i class="fas fa-check-circle"></i> +1.000 Convites Editáveis</li>
-                        <li><i class="fas fa-check-circle"></i> Calculadora de Precificação</li>
-                        <li><i class="fas fa-check-circle"></i> Videoaula Passo a Passo</li>
+                        <li><i class="fas fa-check"></i> 500 Artes Flork Essenciais</li>
+                        <li><i class="fas fa-check"></i> Alta Resolução (PNG)</li>
+                        <li><i class="fas fa-check"></i> Acesso Vitalício</li>
+                        <li style="color: #999; opacity: 0.6;"><i class="fas fa-times" style="color: #ccc;"></i> Sem
+                            Planilha de Precificação</li>
+                        <li style="color: #999; opacity: 0.6;"><i class="fas fa-times" style="color: #ccc;"></i> Sem
+                            Calendário Estratégico</li>
+                        <li style="color: #999; opacity: 0.6;"><i class="fas fa-times" style="color: #ccc;"></i> Sem
+                            Pack de Criativos</li>
                     </ul>
-                    <div class="price-area">
-                        <span class="old-price">De R$47,00</span>
-                        <span class="main-price">R$9,90</span>
-                    </div>
                     <a href="https://checkout.convitescriativos.online/VCCL1O8SD1OK" id="basic-plan-btn"
-                        class="plan-btn">QUERO O BÁSICO</a>
-
-                    <div class="recommendation-bar">
-                        92% das pessoas aproveitam a oferta abaixo:
+                        class="cta-btn trigger-upsell" style="background: #000; box-shadow: 6px 6px 0 #333;">QUERO O
+                        BÁSICO</a>
+                    <div class="payment-methods">
+                        <span class="pix-icon">PIX</span>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-visa"></i>
                     </div>
-                    <div class="arrow-down"><i class="fas fa-arrow-down"></i></div>
                 </div>
 
-                <!-- Complete Plan -->
-                <div class="plan-card complete-plan">
-                    <div class="featured-tag"><i class="fas fa-star"></i> Mais escolhido</div>
-                    <div class="chosen-count">+5.489 pessoas escolheram essa oferta</div>
-
-                    <h3>PLANO COMPLETO</h3>
-                    <div class="all-bonus">TODOS OS BÔNUS INCLUSOS</div>
-
-                    <div class="plan-mockup"><img src="mockup03.png" alt="Mockup Completo"></div>
-
-                    <div class="multiplier-tag">⚡ 3x mais conteúdos</div>
-
+                <!-- Plano Completo -->
+                <div class="plan-card recommended">
+                    <div class="featured-badge">OFERTA MAIS RECOMENDADA</div>
+                    <div class="plan-header">MEGA PACK COMPLETO + BÔNUS</div>
+                    <div class="plan-price"><span class="currency">R$</span><span class="amount">19,90</span></div>
                     <ul class="plan-features">
-                        <li><i class="fas fa-check-circle"></i> +1.000 Convites Editáveis</li>
-                        <li><i class="fas fa-check-circle"></i> Calculadora de Precificação</li>
-                        <li><i class="fas fa-check-circle"></i> Videoaula Passo a Passo</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>BÔNUS:</strong> 100 Formas de Divulgar</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>BÔNUS:</strong> Kit Primeira Venda</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>BÔNUS:</strong> 100 Mensagens Prontas</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>BÔNUS:</strong> +200 Artes Stories/Feed</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>BÔNUS:</strong> Pack Save the Date</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>BÔNUS:</strong> Convites Animados</li>
+                        <li><i class="fas fa-check"></i> +1500 Artes Flork Premium</li>
+                        <li><i class="fas fa-check"></i> <strong>Planilha de Precificação</strong></li>
+                        <li><i class="fas fa-check"></i> <strong>Calendário de Vendas 24/25</strong></li>
+                        <li><i class="fas fa-check"></i> <strong>Pack de Criativos (Anúncios)</strong></li>
+                        <li><i class="fas fa-check"></i> Acesso Vitalício + Atualizações</li>
                     </ul>
-
-                    <div class="price-area">
-                        <span class="old-price">De R$197,00</span>
-                        <span class="main-price">R$27,90</span>
-                        <div class="save-tag">Você economiza R$424,10</div>
+                    <a href="https://checkout.convitescriativos.online/VCCL1O8SD1COMPLETE"
+                        class="cta-btn pulse trigger-upsell">QUERO O COMPLETO!</a>
+                    <div class="payment-methods">
+                        <span class="pix-icon">PIX</span>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-visa"></i>
                     </div>
-                    <a href="https://checkout.convitescriativos.online/VCCL1O8SD1P0"
-                        class="plan-btn primary-btn pulse">QUERO O COMPLETO</a>
-                    <div class="vitalicio">ACESSO IMEDIATO E VITALÍCIO</div>
-                </div>
-            </div>
-            <p class="last-call">APROVEITE AGORA: Você não vai encontrar esse preço depois!</p>
-        </div>
-    </section>
-
-    <!-- DEPOIMENTOS -->
-    <section class="testimonials">
-        <div class="container">
-            <div class="testimonial-summary">
-                <span class="dot"></span> 6.195 mulheres já compraram
-            </div>
-            <h2 class="section-title">O que as clientes estão dizendo</h2>
-
-            <div class="testimonial-list">
-                <div class="t-card">
-                    <div class="t-header">
-                        <div class="t-avatar"><img src="https://randomuser.me/api/portraits/women/11.jpg"
-                                alt="Ana Maria"></div>
-                        <div class="t-info">
-                            <strong>Ana Maria P.</strong>
-                            <small>2d • Recife, PE</small>
-                        </div>
-                    </div>
-                    <p>"Tava com 3 contas atrasadas e sem esperança. Quando vi o anúncio dos convites fiquei com medo,
-                        porque já tinha caído em golpe antes. Mas na situação que eu tava, resolvi tentar. Fiz meus
-                        primeiros convites e vendi no mesmo dia pelo WhatsApp. Vendi 4 convites a R$40 cada. Em um dia
-                        fiz R$160 e paguei a conta de luz que tava atrasada."</p>
-                </div>
-                <div class="t-card">
-                    <div class="t-header">
-                        <div class="t-avatar"><img src="https://randomuser.me/api/portraits/women/44.jpg"
-                                alt="Camila S."></div>
-                        <div class="t-info">
-                            <strong>Camila S.</strong>
-                            <small>1d • Fortaleza, CE</small>
-                        </div>
-                    </div>
-                    <p>"Eu nunca tinha mexido no Canva na vida. Achei que não ia conseguir. Mas é muito simples mesmo.
-                        Segui a videoaula, personalizei meu primeiro convite em 5 minutos e ficou lindo. Mandei pelo
-                        WhatsApp pra uma vizinha que tava fazendo festa do filho e ela pagou R$50 na hora."</p>
-                </div>
-                <div class="t-card">
-                    <div class="t-header">
-                        <div class="t-avatar"><img src="https://randomuser.me/api/portraits/women/65.jpg"
-                                alt="Juliana M."></div>
-                        <div class="t-info">
-                            <strong>Juliana M.</strong>
-                            <small>3h • São Paulo, SP</small>
-                        </div>
-                    </div>
-                    <p>"O que eu mais gostei foi da calculadora de precificação. Eu sempre tive vergonha de cobrar, mas
-                        agora eu sei exatamente quanto cobrar pra ter lucro. O material é completíssimo, os convites são
-                        lindos e muito fáceis de editar. Recomendo pra todo mundo que quer uma renda extra."</p>
+                    <p style="font-size: 13px; margin-top: 20px; font-weight: 700; color: #666; text-align: center;">
+                        MAIOR CUSTO-BENEFÍCIO</p>
                 </div>
             </div>
         </div>
@@ -580,49 +384,41 @@
     <!-- FAQ -->
     <section class="faq">
         <div class="container">
-            <h2 class="section-title">Dúvidas Frequentes</h2>
+            <h2 class="main-title" style="margin-bottom: 40px; text-align: center;">Dúvidas Frequentes:</h2>
             <div class="accordion">
                 <div class="accordion-item">
-                    <div class="accordion-header">Como eu recebo o material? <i class="fas fa-chevron-down"></i></div>
-                    <div class="accordion-content">Após o pagamento (Pix na hora, cartão em minutos), você recebe um
-                        e-mail automático com o link de acesso. É só clicar e começar a usar.</div>
+                    <div class="accordion-header">Como recebo o acesso? <i class="fas fa-chevron-down"></i></div>
+                    <div class="accordion-content">Imediatamente após a confirmação do pagamento no seu e-mail de
+                        compra.</div>
                 </div>
                 <div class="accordion-item">
-                    <div class="accordion-header">Funciona no celular? <i class="fas fa-chevron-down"></i></div>
-                    <div class="accordion-content">Sim! Tudo funciona pelo celular. Você personaliza pelo app do Canva
-                        (grátis) direto no celular e envia pro cliente por WhatsApp.</div>
+                    <div class="accordion-header">Os arquivos são editáveis? <i class="fas fa-chevron-down"></i></div>
+                    <div class="accordion-content">Sim, os arquivos estão em alta resolução (PNG/JPG/PDF) prontos para
+                        imprimir ou usar em qualquer programa.</div>
                 </div>
                 <div class="accordion-item">
-                    <div class="accordion-header">Preciso do Canva pago? <i class="fas fa-chevron-down"></i></div>
-                    <div class="accordion-content">Não! Todos os convites foram feitos com recursos 100% gratuitos do
-                        Canva. Não precisa pagar nada.</div>
-                </div>
-                <div class="accordion-item">
-                    <div class="accordion-header">Posso imprimir os convites? <i class="fas fa-chevron-down"></i></div>
-                    <div class="accordion-content">Sim! Você pode enviar digitalmente pelo WhatsApp (custo zero) OU
-                        imprimir em alta qualidade para entregar pessoalmente.</div>
-                </div>
-                <div class="accordion-item">
-                    <div class="accordion-header">Preciso saber design? <i class="fas fa-chevron-down"></i></div>
-                    <div class="accordion-content">Não! É só abrir o template, trocar o nome, a data e o local. Leva 5
-                        minutos. A videoaula ensina tudo.</div>
-                </div>
-                <div class="accordion-item">
-                    <div class="accordion-header">O valor é uma assinatura mensal? <i class="fas fa-chevron-down"></i>
+                    <div class="accordion-header">Por quanto tempo terei acesso? <i class="fas fa-chevron-down"></i>
                     </div>
-                    <div class="accordion-content">Não. Pagamento ÚNICO. Sem mensalidade. Acesso vitalício com
-                        atualizações.</div>
+                    <div class="accordion-content">O seu acesso é vitalício. Você pode baixar as artes quantas vezes
+                        quiser, para sempre.</div>
                 </div>
                 <div class="accordion-item">
-                    <div class="accordion-header">E se eu não gostar? <i class="fas fa-chevron-down"></i></div>
-                    <div class="accordion-content">Você tem 7 dias de garantia total. Se não gostar, devolvemos 100% sem
-                        perguntas.</div>
+                    <div class="accordion-header">As artes servem para outros produtos? <i
+                            class="fas fa-chevron-down"></i></div>
+                    <div class="accordion-content">Com certeza! Além de canecas, você pode usar em xícaras, almofadas,
+                        azulejos, camisas e diversos outros brindes.</div>
                 </div>
                 <div class="accordion-item">
-                    <div class="accordion-header">Não sei vender, vou conseguir? <i class="fas fa-chevron-down"></i>
+                    <div class="accordion-header">Tem suporte em caso de dúvidas? <i class="fas fa-chevron-down"></i>
                     </div>
-                    <div class="accordion-content">Sim! O Kit Primeira Venda (bônus) ensina exatamente como fazer sua
-                        primeira venda. E as 100 Mensagens Prontas são só copiar e colar no WhatsApp.</div>
+                    <div class="accordion-content">Sim! Oferecemos suporte completo via e-mail e WhatsApp para garantir
+                        que você consiga usar todo o material.</div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Posso vender os produtos físicos? <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">Sim! O pack foi criado para que você possa produzir e vender canecas
+                        personalizadas e lucrar muito com as artes.</div>
                 </div>
             </div>
         </div>
@@ -632,48 +428,47 @@
     <section class="guarantee">
         <div class="container">
             <div class="guarantee-inner">
-                <img src="garantia.png" alt="Garantia 7 Dias" class="guarantee-seal">
-                <h2 class="section-title pink">GARANTIA TOTAL DE 7 DIAS</h2>
-                <p>Oferecemos uma garantia de satisfação total por 7 dias. Se por qualquer motivo você sentir que o
-                    material não foi útil ou que não conseguiu colocar em prática, é só nos avisar e devolvemos 100% do
-                    seu dinheiro — sem perguntas, sem burocracia. A sua tranquilidade vem em primeiro lugar. Você compra
-                    hoje, testa, e só continua se realmente sentir que está funcionando pra você. O risco é todo nosso.
-                    O dinheiro no bolso é todo seu.</p>
-                <a href="#precos" class="cta-btn main-cta pulse">COMPRAR SEM RISCO</a>
+                <img src="assets/garantia.png" alt="Selo Garantia" class="guarantee-seal">
+                <h2 class="main-title">7 DIAS DE <span class="highlight-yellow">GARANTIA</span></h2>
+                <p>Se você não gostar do material por qualquer motivo, nós devolvemos cada centavo do seu investimento.
+                </p>
+                <a href="#precos" class="cta-btn">QUERO TESTAR SEM RISCO</a>
             </div>
         </div>
     </section>
 
+    <!-- FOOTER -->
     <footer class="footer">
-        <p>Copyright © 2026 | Todos os direitos reservados.</p>
+        <div class="container">
+            <p>&copy; 2026 MEGA PACK FLORK CANECAS™</p>
+            <p>A biblioteca definitiva para sublimadores de sucesso.</p>
+        </div>
     </footer>
 
     <!-- Upsell Modal -->
     <div id="upsell-modal" class="modal-overlay">
         <div class="modal-content">
-            <button class="close-modal">&times;</button>
-            <h2 class="modal-title">Espere! Oferta Especial 🔥</h2>
-            <p class="modal-sub">Leve o <strong>Plano Completo</strong> com desconto exclusivo!</p>
-
+            <button class="close-modal"
+                style="position: absolute; top: 15px; right: 15px; background: none; border: none; font-size: 30px; font-weight: 900; cursor: pointer;">&times;</button>
+            <div class="modal-title">OPORTUNIDADE ÚNICA!</div>
+            <p class="modal-sub">Leve o COMBO PREMIUM por apenas:</p>
             <div class="modal-price-box">
-                <span class="modal-old-price">R$147,00</span>
-                <span class="modal-new-price">R$18,99</span>
+                <span class="modal-old-price">R$ 97</span>
+                <span class="modal-new-price">R$ 27</span>
             </div>
-
-            <ul class="modal-features">
-                <li><i class="fas fa-check-square"></i> +1.000 Convites Premium</li>
-                <li><i class="fas fa-check-square"></i> Pack Convites Animados</li>
-                <li><i class="fas fa-check-square"></i> +20 Categorias Organizadas</li>
-                <li><i class="fas fa-check-square"></i> BÔNUS: Convites mais vendidos 2026</li>
-                <li><i class="fas fa-check-square"></i> BÔNUS: Instagram Pack</li>
-                <li><i class="fas fa-check-square"></i> BÔNUS: Calculadora Automática</li>
-                <li><i class="fas fa-check-square"></i> BÔNUS: Atualizações Vitalícias</li>
+            <ul class="modal-features" style="list-style: none; text-align: left; margin: 30px 0; font-weight: 700;">
+                <li style="margin-bottom: 10px;"><i class="fas fa-plus-circle"
+                        style="color: var(--cta); margin-right: 10px;"></i> +500 Frases Flork Extras</li>
+                <li style="margin-bottom: 10px;"><i class="fas fa-plus-circle"
+                        style="color: var(--cta); margin-right: 10px;"></i> Artes para Camisetas e Almofadas</li>
+                <li style="margin-bottom: 10px;"><i class="fas fa-plus-circle"
+                        style="color: var(--cta); margin-right: 10px;"></i> Pack Stickers e Etiquetas</li>
             </ul>
-
-            <a href="https://checkout.convitescriativos.online/VCCL1O8SD1OX" class="modal-btn-primary">QUERO O COMPLETO
-                POR R$18,99</a>
-            <a href="https://checkout.convitescriativos.online/VCCL1O8SD1OK" class="modal-btn-secondary">Continuar com o
-                Plano Básico</a>
+            <a href="https://checkout.convitescriativos.online/VCCL1O8SD1P0" class="cta-btn">SIM, QUERO O COMBO
+                COMPLETO!</a>
+            <a href="https://checkout.convitescriativos.online/VCCL1O8SD1OK" class="modal-btn-secondary"
+                style="display: block; margin-top: 25px; font-weight: 700; text-decoration: none; color: #666; font-size: 13px;">Não,
+                quero apenas o básico de R$ 10,00</a>
         </div>
     </div>
 
