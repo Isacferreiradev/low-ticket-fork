@@ -82,16 +82,21 @@ triggerBtns.forEach(btn => {
 });
 
 const closeModal = (e) => {
-    if (e) e.preventDefault();
+    if (e && e.preventDefault) e.preventDefault();
     modal.style.display = 'none';
     document.body.classList.remove('no-scroll');
 };
 
 if (closeBtn) closeBtn.addEventListener('click', closeModal);
+if (secondaryBtn) secondaryBtn.addEventListener('click', () => {
+    upsellAccepted = true;
+    // Let the default link behavior work
+});
 
 window.addEventListener('click', (e) => {
     if (e.target === modal) closeModal();
 });
+
 
 // Initialize
 window.onload = function () {

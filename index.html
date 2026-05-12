@@ -13,78 +13,30 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Montserrat:wght@800;900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-        media="print" onload="this.media='all'">
-    <noscript>
-        <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    </noscript>
-    <style>
-        :root {
-            --primary: #FFCC00;
-            --white: #FFFFFF;
-            --secondary: #000000;
-        }
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1520608649737436');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=1520608649737436&ev=PageView&noscript=1" /></noscript>
+    <!-- End Meta Pixel Code -->
 
-        body {
-            font-family: 'Inter', sans-serif;
-            background: var(--white);
-            color: var(--secondary);
-            margin: 0;
-            overflow-x: hidden;
-            line-height: 1.4;
-        }
-
-        .hero {
-            padding: 60px 0 40px;
-            text-align: center;
-        }
-
-        .main-title {
-            font-size: 28px;
-            font-weight: 900;
-            margin-bottom: 30px;
-            padding: 0 10px;
-            font-family: 'Montserrat', sans-serif;
-            text-transform: uppercase;
-            letter-spacing: -1px;
-        }
-
-        .highlight-yellow {
-            background: var(--primary);
-            padding: 2px 8px;
-            box-shadow: 4px 4px 0 #000;
-            display: inline-block;
-            margin: 5px 0;
-        }
-
-        .hero-image img {
-            width: 100%;
-            max-width: 300px;
-            height: auto;
-            display: block;
-            margin: 0 auto;
-            border: 4px solid #000;
-            box-shadow: 12px 12px 0px #000;
-            transform: rotate(-2deg);
-        }
-
-        .cta-btn {
-            display: block;
-            background: #22C55E;
-            color: white;
-            padding: 25px;
-            border-radius: 6px;
-            font-weight: 900;
-            text-align: center;
-            text-decoration: none;
-            border: 4px solid #000;
-            box-shadow: 8px 8px 0 #000;
-            text-transform: uppercase;
-            font-size: 20px;
-        }
-    </style>
+    <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck
+        data-utmify-prevent-subids async defer></script>
 </head>
 
 <body>
@@ -127,11 +79,22 @@
         </div>
     </section>
 
+    <!-- SCROLLING BANNER -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker-item">Sublimação Profissional</div>
+            <div class="ticker-item">Canecas de Alta Qualidade</div>
+            <div class="ticker-item">Flork Memes Virais</div>
+            <div class="ticker-item">Mockups Premium Inclusos</div>
+            <div class="ticker-item">Artes 100% Editáveis</div>
+            <div class="ticker-item">Acesso Vitalício</div>
+        </div>
+    </div>
+
     <!-- VEJA OS MODELOS SECTION -->
-    <section class="models-gallery" style="padding: 40px 0;">
+    <section class="models-gallery">
         <div class="container">
-            <h2 class="main-title" style="text-align: center; margin-bottom: 40px;">VEJA O QUE VOCÊ VAI <span
-                    class="highlight-yellow">RECEBER</span></h2>
+            <h2 class="main-title text-center">VEJA O QUE VOCÊ VAI <span class="highlight-yellow">RECEBER</span></h2>
             <div class="gallery-scroll">
                 <div class="gallery-track">
                     <div class="gallery-item"><img src="assets/galeria/caneca_advogado.png" alt="Flork Advogado"
@@ -160,18 +123,6 @@
         </div>
     </section>
 
-    <!-- SCROLLING BANNER -->
-    <div class="ticker-wrap">
-        <div class="ticker">
-            <div class="ticker-item">Sublimação Profissional</div>
-            <div class="ticker-item">Canecas de Alta Qualidade</div>
-            <div class="ticker-item">Flork Memes Virais</div>
-            <div class="ticker-item">Mockups Premium Inclusos</div>
-            <div class="ticker-item">Artes 100% Editáveis</div>
-            <div class="ticker-item">Acesso Vitalício</div>
-        </div>
-    </div>
-
     <!-- O QUE VOCÊ VAI RECEBER -->
     <section class="what-receive">
         <div class="tape-header">VOCÊ RECEBE TUDO ISSO:</div>
@@ -183,25 +134,57 @@
             <div class="acesso-badge">LIBERAÇÃO IMEDIATA APÓS O PIX</div>
 
             <div class="items-list">
-                <div class="item"><i class="fas fa-check-square"></i>
-                    <div><strong>+1500 Artes Flork Premium</strong>
+                <div class="item">
+                    <i class="fas fa-check-square"></i>
+                    <div>
+                        <strong>+1500 Artes Flork Premium</strong>
                         <p>Prontas para canecas, xícaras e brindes.</p>
                     </div>
                 </div>
-                <div class="item"><i class="fas fa-check-square"></i>
-                    <div><strong>Artes Por Nichos</strong>
+                <div class="item">
+                    <i class="fas fa-check-square"></i>
+                    <div>
+                        <strong>Artes Por Nichos</strong>
                         <p>Futebol, Profissões, Casais, Memes e muito mais...</p>
                     </div>
                 </div>
-                <div class="item"><i class="fas fa-check-square"></i>
-                    <div><strong>Mockups Reais</strong>
+                <div class="item">
+                    <i class="fas fa-check-square"></i>
+                    <div>
+                        <strong>Mockups Reais</strong>
                         <p>Para divulgar no Instagram, Shopee e WhatsApp.</p>
                     </div>
                 </div>
-                <div class="item"><i class="fas fa-check-square"></i>
-                    <div><strong>Arquivos PNG/PDF/JPG</strong>
+                <div class="item">
+                    <i class="fas fa-check-square"></i>
+                    <div>
+                        <strong>Arquivos PNG/PDF/JPG</strong>
                         <p>Alta resolução para impressão perfeita.</p>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-works">
+        <div class="container">
+            <h2 class="main-title text-center">COMO FUNCIONA O <span class="highlight-yellow">ACESSO</span>?</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">01</div>
+                    <h4>Escolha o Plano</h4>
+                    <p>Selecione a oferta que melhor atende suas necessidades.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">02</div>
+                    <h4>Acesso Instantâneo</h4>
+                    <p>Após o pagamento, você recebe o link no seu e-mail na hora.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">03</div>
+                    <h4>Comece a Produzir</h4>
+                    <p>Baixe as artes e comece a vender suas canecas hoje mesmo.</p>
                 </div>
             </div>
         </div>
@@ -210,8 +193,7 @@
     <!-- FEATURES -->
     <section class="features">
         <div class="container">
-            <h2 class="main-title" style="margin-bottom: 50px;">POR QUE O <span class="highlight-yellow">MEGA
-                    PACK</span>?</h2>
+            <h2 class="main-title text-center">POR QUE O <span class="highlight-yellow">MEGA PACK</span>?</h2>
             <div class="features-grid">
                 <div class="feature-card">
                     <div class="icon-wrap"><i class="fas fa-clock"></i></div>
@@ -235,12 +217,12 @@
     <!-- IDEAL PARA -->
     <section class="ideal-for">
         <div class="container">
-            <h2 class="main-title" style="color: var(--primary); margin-bottom: 40px;">Ideal para você:</h2>
+            <h2 class="main-title text-center" style="color: var(--primary);">IDEAL PARA VOCÊ QUE:</h2>
             <div class="checklist">
-                <div class="check-item"><i class="fas fa-check"></i> Sublimadores que querem agilidade</div>
-                <div class="check-item"><i class="fas fa-check"></i> Designers e Artesãos</div>
-                <div class="check-item"><i class="fas fa-check"></i> Lojistas de personalizados</div>
-                <div class="check-item"><i class="fas fa-check"></i> Quem quer renda extra</div>
+                <div class="check-item"><i class="fas fa-check"></i> É sublimador e quer agilidade</div>
+                <div class="check-item"><i class="fas fa-check"></i> É designer ou artesão</div>
+                <div class="check-item"><i class="fas fa-check"></i> Tem loja de personalizados</div>
+                <div class="check-item"><i class="fas fa-check"></i> Quer uma nova fonte de renda</div>
             </div>
         </div>
     </section>
@@ -248,10 +230,8 @@
     <!-- BÔNUS SECTION -->
     <section class="bonus-section">
         <div class="container">
-            <div class="bonus-pre" style="text-align: center; font-weight: 900; color: #666; margin-bottom: 10px;">
-                PRESENTES EXCLUSIVOS</div>
-            <h2 class="main-title" style="text-align: center; margin-bottom: 50px;">BÔNUS LIBERADOS <span
-                    class="highlight-yellow">HOJE</span></h2>
+            <div class="bonus-pre text-center">PRESENTES EXCLUSIVOS</div>
+            <h2 class="main-title text-center">BÔNUS LIBERADOS <span class="highlight-yellow">HOJE</span></h2>
 
             <div class="bonus-grid">
                 <!-- Bônus 1 -->
@@ -263,9 +243,7 @@
                         <h4>PLANILHA DE PRECIFICAÇÃO AUTOMÁTICA</h4>
                         <p>Chega de levar prejuízo! Saiba exatamente quanto cobrar por cada caneca levando em conta seus
                             custos e lucro real.</p>
-                        <div
-                            style="font-size: 13px; font-weight: 800; color: #999; margin-bottom: 10px; text-decoration: line-through;">
-                            VALOR ORIGINAL: R$ 67,00</div>
+                        <div class="old-price-tag">VALOR ORIGINAL: R$ 67,00</div>
                         <div class="free-badge">GRÁTIS HOJE</div>
                     </div>
                 </div>
@@ -278,9 +256,7 @@
                         <h4>CALENDÁRIO DE VENDAS 2025/2026</h4>
                         <p>O mapa das datas que mais vendem no ano. Saiba com antecedência quando preparar suas
                             campanhas e não perca nenhuma oportunidade.</p>
-                        <div
-                            style="font-size: 13px; font-weight: 800; color: #999; margin-bottom: 10px; text-decoration: line-through;">
-                            VALOR ORIGINAL: R$ 47,00</div>
+                        <div class="old-price-tag">VALOR ORIGINAL: R$ 47,00</div>
                         <div class="free-badge">GRÁTIS HOJE</div>
                     </div>
                 </div>
@@ -293,9 +269,7 @@
                         <h4>PACK DE CRIATIVOS PARA ANÚNCIOS</h4>
                         <p>Vídeos e artes prontas para você usar no Facebook, Instagram e WhatsApp. Atraia clientes
                             todos os dias sem precisar gravar nada.</p>
-                        <div
-                            style="font-size: 13px; font-weight: 800; color: #999; margin-bottom: 10px; text-decoration: line-through;">
-                            VALOR ORIGINAL: R$ 127,00</div>
+                        <div class="old-price-tag">VALOR ORIGINAL: R$ 127,00</div>
                         <div class="free-badge">GRÁTIS HOJE</div>
                     </div>
                 </div>
@@ -306,8 +280,7 @@
     <!-- TESTIMONIALS -->
     <section class="testimonials">
         <div class="container">
-            <h2 class="main-title" style="margin-bottom: 50px; text-align: center;">O que dizem os <span
-                    class="highlight-yellow">sublimadores</span>:</h2>
+            <h2 class="main-title text-center">O QUE DIZEM OS <span class="highlight-yellow">SUBLIMADORES</span>:</h2>
             <div class="t-card">
                 <div class="t-header">
                     <div class="t-avatar"><img src="https://randomuser.me/api/portraits/women/11.jpg" alt="Ana"></div>
@@ -338,16 +311,12 @@
                         <li><i class="fas fa-check"></i> 500 Artes Flork Essenciais</li>
                         <li><i class="fas fa-check"></i> Alta Resolução (PNG)</li>
                         <li><i class="fas fa-check"></i> Acesso Vitalício</li>
-                        <li style="color: #999; opacity: 0.6;"><i class="fas fa-times" style="color: #ccc;"></i> Sem
-                            Planilha de Precificação</li>
-                        <li style="color: #999; opacity: 0.6;"><i class="fas fa-times" style="color: #ccc;"></i> Sem
-                            Calendário Estratégico</li>
-                        <li style="color: #999; opacity: 0.6;"><i class="fas fa-times" style="color: #ccc;"></i> Sem
-                            Pack de Criativos</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Sem Planilha de Precificação</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Sem Calendário Estratégico</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Sem Pack de Criativos</li>
                     </ul>
-                    <a href="https://checkout.convitescriativos.online/VCCL1O8SD1OK" id="basic-plan-btn"
-                        class="cta-btn trigger-upsell" style="background: #000; box-shadow: 6px 6px 0 #333;">QUERO O
-                        BÁSICO</a>
+                    <a href="https://pay.lowify.com.br/checkout?product_id=V9PNfS"
+                        class="cta-btn trigger-upsell basic-btn">QUERO O BÁSICO</a>
                     <div class="payment-methods">
                         <span class="pix-icon">PIX</span>
                         <i class="fab fa-cc-mastercard"></i>
@@ -363,19 +332,18 @@
                     <ul class="plan-features">
                         <li><i class="fas fa-check"></i> +1500 Artes Flork Premium</li>
                         <li><i class="fas fa-check"></i> <strong>Planilha de Precificação</strong></li>
-                        <li><i class="fas fa-check"></i> <strong>Calendário de Vendas 24/25</strong></li>
+                        <li><i class="fas fa-check"></i> <strong>Calendário de Vendas 25/26</strong></li>
                         <li><i class="fas fa-check"></i> <strong>Pack de Criativos (Anúncios)</strong></li>
                         <li><i class="fas fa-check"></i> Acesso Vitalício + Atualizações</li>
                     </ul>
-                    <a href="https://checkout.convitescriativos.online/VCCL1O8SD1COMPLETE"
-                        class="cta-btn pulse trigger-upsell">QUERO O COMPLETO!</a>
+                    <a href="https://pay.lowify.com.br/checkout?product_id=GfCnf4" class="cta-btn pulse">QUERO O
+                        COMPLETO!</a>
                     <div class="payment-methods">
                         <span class="pix-icon">PIX</span>
                         <i class="fab fa-cc-mastercard"></i>
                         <i class="fab fa-cc-visa"></i>
                     </div>
-                    <p style="font-size: 13px; margin-top: 20px; font-weight: 700; color: #666; text-align: center;">
-                        MAIOR CUSTO-BENEFÍCIO</p>
+                    <div class="value-anchor">MAIOR CUSTO-BENEFÍCIO</div>
                 </div>
             </div>
         </div>
@@ -384,7 +352,7 @@
     <!-- FAQ -->
     <section class="faq">
         <div class="container">
-            <h2 class="main-title" style="margin-bottom: 40px; text-align: center;">Dúvidas Frequentes:</h2>
+            <h2 class="main-title text-center">DÚVIDAS FREQUENTES:</h2>
             <div class="accordion">
                 <div class="accordion-item">
                     <div class="accordion-header">Como recebo o acesso? <i class="fas fa-chevron-down"></i></div>
@@ -442,35 +410,35 @@
         <div class="container">
             <p>&copy; 2026 MEGA PACK FLORK CANECAS™</p>
             <p>A biblioteca definitiva para sublimadores de sucesso.</p>
+            <div class="trust-badges">
+                <i class="fas fa-lock"></i> Compra 100% Segura | <i class="fas fa-shield-alt"></i> Satisfação Garantida
+            </div>
         </div>
     </footer>
 
     <!-- Upsell Modal -->
     <div id="upsell-modal" class="modal-overlay">
         <div class="modal-content">
-            <button class="close-modal"
-                style="position: absolute; top: 15px; right: 15px; background: none; border: none; font-size: 30px; font-weight: 900; cursor: pointer;">&times;</button>
+            <button class="close-modal">&times;</button>
             <div class="modal-title">OPORTUNIDADE ÚNICA!</div>
             <p class="modal-sub">Leve o COMBO PREMIUM por apenas:</p>
             <div class="modal-price-box">
-                <span class="modal-old-price">R$ 97</span>
-                <span class="modal-new-price">R$ 27</span>
+                <span class="modal-old-price">R$ 19,90</span>
+                <span class="modal-new-price">R$ 14,90</span>
             </div>
-            <ul class="modal-features" style="list-style: none; text-align: left; margin: 30px 0; font-weight: 700;">
-                <li style="margin-bottom: 10px;"><i class="fas fa-plus-circle"
-                        style="color: var(--cta); margin-right: 10px;"></i> +500 Frases Flork Extras</li>
-                <li style="margin-bottom: 10px;"><i class="fas fa-plus-circle"
-                        style="color: var(--cta); margin-right: 10px;"></i> Artes para Camisetas e Almofadas</li>
-                <li style="margin-bottom: 10px;"><i class="fas fa-plus-circle"
-                        style="color: var(--cta); margin-right: 10px;"></i> Pack Stickers e Etiquetas</li>
+            <ul class="modal-features">
+                <li><i class="fas fa-check-circle"></i> +1500 Artes Flork Premium</li>
+                <li><i class="fas fa-check-circle"></i> Planilha de Precificação Automática</li>
+                <li><i class="fas fa-check-circle"></i> Calendário de Vendas 2025/2026</li>
+                <li><i class="fas fa-check-circle"></i> Pack de Criativos para Anúncios</li>
+                <li><i class="fas fa-check-circle"></i> Acesso Vitalício + Atualizações</li>
             </ul>
-            <a href="https://checkout.convitescriativos.online/VCCL1O8SD1P0" class="cta-btn">SIM, QUERO O COMBO
+            <a href="https://pay.lowify.com.br/checkout?product_id=9gNhl8" class="cta-btn">SIM, QUERO O COMBO
                 COMPLETO!</a>
-            <a href="https://checkout.convitescriativos.online/VCCL1O8SD1OK" class="modal-btn-secondary"
-                style="display: block; margin-top: 25px; font-weight: 700; text-decoration: none; color: #666; font-size: 13px;">Não,
-                quero apenas o básico de R$ 10,00</a>
+            <a href="#" class="modal-btn-secondary">Não, quero apenas o básico de R$ 9,90</a>
         </div>
     </div>
+
 
     <script src="script.js"></script>
 </body>
